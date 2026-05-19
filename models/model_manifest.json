@@ -6,7 +6,7 @@
     "framework": "pytorch-torchscript",
     "license": "MIT",
     "repo_url": "https://github.com/tomkaba/poker44-miner-ml13tens25",
-    "repo_commit": "fcd9677bb80b6a19c8e1a06ec8e15b0c1b35d154",
+    "repo_commit": "e6015f076218191fd336355912948080b886462a",
     "inference_mode": "local",
     "training_data_statement": "Trained with benchmark groundtruth",
     "data_attestation": "This miner does not train on validator-private human data.",
@@ -23,6 +23,6 @@
         "poker44/utils/model_manifest.py",
         "poker44/validator/synapse.py"
     ],
-    "implementation_sha256": "c75ac78e6e22fe23f49452687b10564cf80c3539d1bc4206608d45a10ba3a627",
+    "implementation_sha256": "ea5f01b9f4a5f984266a4699c9314da07695605fb46235416480daad9430af55",
     "notes": "Gen13Tens25 neural network scorer (POT=170, AAF=10, ft7)."
 }
